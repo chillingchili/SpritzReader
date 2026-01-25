@@ -4,19 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SpritzReader</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <h1>Add in your text:</h1>
-    <input type="text" id="textInput" placeholder="Type or paste your text here">
-    <br><br>
-    <button id="submitBtn">Submit</button>
-    <h2>Output:</h2>
-    <div id="outputContainer" style="width: 20%">
-        <div id="pre"></div><br>
-        <div id="orp"></div><br>
-        <div id="post"></div>
-    </div>
 
+<body class="bg-neutral-800">
+    <div id="title" class="w-screen pt-20 pb-10">
+        <h1 class="biorhyme text-8xl justify-self-center text-amber-300 mb-10">SpritzReader</h1>
+        <h2 class="biorhyme text-xl justify-self-center text-neutral-500">Unlock your potential by reading faster</h2>
+    </div> 
+    <div id="divider" class="justify-self-center bg-neutral-700 w-1/2 h-0.5"></div>
+    <div class="w-screen box-border p-10 justify-center content-center space-mono-regular">
+        <div id="outputContainer" class="relative h-60 bg-neutral-900 text-9xl font-mono flex items-center justify-center overflow-hidden">
+            <div id="pre" class="flex-[0.6] text-right text-neutral-400">t</div>
+            <div id="orp" class="flex-none text-amber-300 px-1">e</div>
+            <div id="post" class="flex-1 text-left text-neutral-400">xt</div>
+            <div class="absolute top-1/4 bottom-1/4 w-1 bg-amber-300 left-[38.2%] -translate-x-1/2 opacity-90"></div>
+        </div>
+        <div class="w-1/2 justify-self-center mb-20 mt-10">
+            <textarea id="textInput" placeholder="Paste your text here..." class="w-full h-10 text-center text-xl border-0 rounded-lg text-neutral-400 focus:outline-none resize-none"></textarea>
+            <button id="submitBtn" class="text-center w-full text-amber-200 hover:underline">Submit</button>
+        </div>
+    </div>
 </body>
 <script src="index.js"></script>
 </html>

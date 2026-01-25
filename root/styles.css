@@ -1,0 +1,20 @@
+@import "tailwindcss";
+.biorhyme{
+  font-family: "BioRhyme", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: light;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+textarea {
+  overflow: hidden;
+  font-family: inherit;
+}
